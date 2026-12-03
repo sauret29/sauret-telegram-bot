@@ -3,22 +3,22 @@
   "verdicts": {
     "base": {
       "W": "VENDER",
-      "D": "ESPERAR",
-      "H4": "ESPERAR",
-      "H1": "ESPERAR"
+      "D": "VENDER",
+      "H4": "VENDER",
+      "H1": "VENDER"
     },
     "pro": {
       "W": "VENDER",
-      "D": "ESPERAR",
-      "H4": "ESPERAR",
-      "H1": "ESPERAR"
+      "D": "VENDER",
+      "H4": "VENDER",
+      "H1": "VENDER"
     }
   },
   "warnings": {
-    "W": false,
-    "D": true,
-    "H4": true,
-    "H1": true
+    "W": true,
+    "D": false,
+    "H4": false,
+    "H1": false
   },
-  "lastCheck": "2026-12-02T10:31:01.731Z"
+  "lastCheck": "2026-12-03T12:52:57.356Z"
 }
