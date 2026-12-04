@@ -1,8 +1,8 @@
 {
-  "position": null,
-  "entryPrice": null,
-  "tpPrice": null,
-  "entryTime": null,
+  "position": "short",
+  "entryPrice": 52050,
+  "tpPrice": 50488.5,
+  "entryTime": 1796342400000,
   "tpParcialHecho": false,
-  "lastProcessedTime": 1796270400000
+  "lastProcessedTime": 1796342400000
 }
