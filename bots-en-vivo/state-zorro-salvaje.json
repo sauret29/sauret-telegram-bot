@@ -3,6 +3,6 @@
   "entryPrice": 48786.33,
   "tpPrice": 47322.7401,
   "entryTime": 1796400000000,
-  "tpParcialHecho": false,
-  "lastProcessedTime": 1796400000000
+  "tpParcialHecho": true,
+  "lastProcessedTime": 1796428800000
 }
