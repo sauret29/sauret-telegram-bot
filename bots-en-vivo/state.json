@@ -16,9 +16,9 @@
   },
   "warnings": {
     "W": true,
-    "D": true,
+    "D": false,
     "H4": true,
     "H1": true
   },
-  "lastCheck": "2026-12-05T22:00:40.979Z"
+  "lastCheck": "2026-12-06T03:13:22.580Z"
 }
