@@ -4,8 +4,8 @@
     "base": {
       "W": "VENDER",
       "D": "ESPERAR",
-      "H4": "ESPERAR",
-      "H1": "COMPRAR"
+      "H4": "COMPRAR",
+      "H1": "ESPERAR"
     },
     "pro": {
       "W": "VENDER",
@@ -18,7 +18,7 @@
     "W": false,
     "D": true,
     "H4": true,
-    "H1": false
+    "H1": true
   },
-  "lastCheck": "2026-12-22T23:25:28.828Z"
+  "lastCheck": "2026-12-23T03:28:57.874Z"
 }
