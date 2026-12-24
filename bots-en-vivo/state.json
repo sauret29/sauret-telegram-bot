@@ -17,8 +17,8 @@
   "warnings": {
     "W": false,
     "D": true,
-    "H4": true,
+    "H4": false,
     "H1": true
   },
-  "lastCheck": "2026-12-24T09:22:26.028Z"
+  "lastCheck": "2026-12-24T16:42:10.558Z"
 }
