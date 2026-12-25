@@ -5,20 +5,20 @@
       "W": "VENDER",
       "D": "ESPERAR",
       "H4": "COMPRAR",
-      "H1": "VENDER"
+      "H1": "COMPRAR"
     },
     "pro": {
       "W": "VENDER",
       "D": "ESPERAR",
       "H4": "ESPERAR",
-      "H1": "VENDER"
+      "H1": "ESPERAR"
     }
   },
   "warnings": {
     "W": false,
     "D": true,
     "H4": false,
-    "H1": true
+    "H1": false
   },
-  "lastCheck": "2026-12-24T21:34:20.458Z"
+  "lastCheck": "2026-12-25T01:49:44.991Z"
 }
