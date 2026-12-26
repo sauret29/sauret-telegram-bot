@@ -4,14 +4,14 @@
     "base": {
       "W": "VENDER",
       "D": "ESPERAR",
-      "H4": "ESPERAR",
-      "H1": "ESPERAR"
+      "H4": "VENDER",
+      "H1": "VENDER"
     },
     "pro": {
       "W": "VENDER",
       "D": "ESPERAR",
-      "H4": "ESPERAR",
-      "H1": "ESPERAR"
+      "H4": "VENDER",
+      "H1": "VENDER"
     }
   },
   "warnings": {
@@ -20,5 +20,5 @@
     "H4": true,
     "H1": true
   },
-  "lastCheck": "2026-12-26T18:53:00.172Z"
+  "lastCheck": "2026-12-26T22:35:34.646Z"
 }
